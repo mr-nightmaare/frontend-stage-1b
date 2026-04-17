@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Supreme Gojo - Software Developer Profile Card">
+    <title>Gojo's Profile | HNG14 Profile Card</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+        <article class="profile-card" data-testid="test-profile-card">
+            
+            <div class="card-left">
+                <figure class="avatar-container">
+                    <img data-testid="test-user-avatar" src="./images/image.png" alt="Profile picture of The Supreme Gojo" class="avatar">
+                    <div class="status-indicator" title="Online"></div>
+                </figure>
+                
+                <header class="profile-header">
+                    <h1 data-testid="test-user-name" class="user-name">The Supreme Gojo</h1>
+                    <p class="user-role">Software Developer</p>
+                </header>
+                
+                <nav class="social-nav" aria-label="Social links">
+                    <ul data-testid="test-user-social-links" class="social-links">
+                        <li>
+                            <a data-testid="test-user-social-twitter" href="https://x.com/Nightmare36554" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X (Twitter) Profile">X (Twitter)</a>
+                        </li>
+                        <li>
+                            <a data-testid="test-user-social-github" href="https://github.com/mr-nightmaare" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub Profile">GitHub</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            
+            <div class="card-right">
+                <section class="info-section bio-section" aria-labelledby="bio-heading">
+                    <h2 id="bio-heading" class="section-title">About Me</h2>
+                    <p data-testid="test-user-bio" class="bio-text">
+                        I'm human, a Software developer based on the moon, with a passion for building and find problems that needs solutions. I specialize in any Interesting stack. Beyond coding, I'm a musician at heart. I play the drums and other instruments, finding inspiration in rhythm and creativity!
+                    </p>
+                </section>
+                
+                <div class="lists-container">
+                    <section class="info-section" aria-labelledby="hobbies-heading">
+                        <h2 id="hobbies-heading" class="section-title">Hobbies</h2>
+                        <ul data-testid="test-user-hobbies" class="tag-list">
+                            <li class="tag">Gaming</li>
+                            <li class="tag">Writing Code</li>
+                            <li class="tag">Learning Tech</li>
+                            <li class="tag">Making Music</li>
+                        </ul>
+                    </section>
+                    
+                    <section class="info-section" aria-labelledby="dislikes-heading">
+                        <h2 id="dislikes-heading" class="section-title">Dislikes</h2>
+                        <ul data-testid="test-user-dislikes" class="tag-list dislikes">
+                            <li class="tag">Spaghetti Code</li>
+                            <li class="tag">Bugs</li>
+                            <li class="tag">Bad Vibes</li>
+                        </ul>
+                    </section>
+                </div>
+                
+                <footer class="profile-footer">
+                    <div class="time-container">
+                        <span class="time-label" id="time-label">Current Epoch Time:</span>
+                        <span data-testid="test-user-time" class="time-value" aria-live="polite" aria-atomic="true" aria-labelledby="time-label">Loading...</span>
+                        <span class="time-unit" aria-hidden="true">ms</span>
+                    </div>
+                </footer>
+            </div>
+            
+        </article>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+</html>
